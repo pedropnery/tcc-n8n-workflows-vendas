@@ -1,0 +1,22 @@
+ordem,id,titulo,proposito,usa_ia,n_nos,gatilho,nos_crm,I1_sem_tratamento_erro,I2_sem_retentativa,I3_escrita_crm_sem_validacao,I4_ia_sem_supervisao,I5_segredo_embutido,erro_silenciado,agente_com_ferramenta_crm,autor,url
+1,8647,Process Shopify Lead Emails from Gmail to HubSpot Contacts and Deals,PIPE,não,8,gmailTrigger,hubspot,sim,sim,não,n/a,não,não,não,shahzaibanwar,https://n8n.io/workflows/8647
+2,4839,Automate Contact Enrichment from HubSpot to Salesforce using Explorium.ai,ENRI,não,10,hubspotTrigger,hubspot; hubspotTrigger; salesforce,sim,sim,não,n/a,não,não,não,explorium,https://n8n.io/workflows/4839
+3,11535,Extract Meeting Tasks from Google Docs to GoHighLevel CRM with GPT-4,REUN,sim,23,scheduleTrigger,highLevelTool,sim,n/a,n/a,sim,não,não,sim,madpanda,https://n8n.io/workflows/11535
+4,9411,Sync Lead Replies from Google Sheets to GHL CRM & Create ClickUp Follow-up Tasks,FOLL,não,8,googleSheetsTrigger,highLevel,sim,sim,não,n/a,não,não,não,rahul08,https://n8n.io/workflows/9411
+5,12781,Send daily CRM summary reports to Mattermost from HubSpot,RELA,não,16,webhook,hubspot,sim,sim,não,n/a,não,não,não,vinci-king-01,https://n8n.io/workflows/12781
+6,6815,"AI-Generated Account Briefs with MadKudu, OpenAI & Salesforce for Outreach",FOLL,sim,7,manualTrigger,salesforce,sim,sim,n/a,n/a,não,não,não,margorey,https://n8n.io/workflows/6815
+7,13740,"Route and qualify email leads with Gmail, Gemini, Slack, Sheets and Salesforce",QUAL,sim,25,evaluationTrigger; gmailTrigger,salesforce,sim,não,não,sim,não,sim,não,milobravo1,https://n8n.io/workflows/13740
+8,4242,Enrich Pipedrive CRM Contact Data with LinkedIn Profiles using GPT & Multi-CRM Support,ENRI,sim,30,hubspotTrigger; pipedriveTrigger,hubspot; hubspotTool; hubspotTrigger; pipedriveTool; pipedriveTrigger,sim,sim,n/a,sim,não,sim,sim,kulia,https://n8n.io/workflows/4242
+9,5676,"Customer Onboarding Automation with HubSpot, Email Sequences and Team Alerts",POSV,não,15,webhook,hubspot,sim,sim,não,n/a,não,não,não,dae221,https://n8n.io/workflows/5676
+10,16226,"Track customer support hiring signals with Coresignal, Elasticsearch, and HubSpot",PROS,não,34,manualTrigger; scheduleTrigger,hubspot,sim,sim,não,n/a,não,sim,não,amulagalijev,https://n8n.io/workflows/16226
+11,12679,Sync contacts two-way between Zoho CRM and KlickTipp,SYNC,não,32,klicktippTrigger; webhook,zohoCrm,sim,sim,não,n/a,não,não,não,KlickTipp,https://n8n.io/workflows/12679
+12,6712,Sync Event Attendees from Eventbrite to Pipedrive Automatically,CAPT,não,6,manualTrigger; scheduleTrigger,pipedrive,sim,sim,não,n/a,não,não,não,rbreen,https://n8n.io/workflows/6712
+13,16385,"Quote freight shipments via WhatsApp with Google Gemini, HighLevel, and Warp",PIPE,sim,16,whatsAppTrigger,highLevel; highLevelTool,sim,não,n/a,sim,não,não,sim,iamvaar,https://n8n.io/workflows/16385
+14,12027,"Forecast Zoho CRM deals with AlphaVantage market data, GPT‑4 and Slack alerts",PIPE,sim,11,cron,zohoCrm,sim,sim,sim,sim,não,não,não,weblineindia,https://n8n.io/workflows/12027
+15,8929,"Automate Lead Qualification Calls with Salesforce, Retell AI, and OpenAI Analysis",QUAL,sim,8,webhook,salesforce,sim,sim,não,sim,não,não,não,srikolagani,https://n8n.io/workflows/8929
+16,9480,AI-Powered Zoho CRM Lead Management with OpenAI GPT,QUAL,sim,11,chatTrigger; mcpTrigger,zohoCrmTool,sim,n/a,n/a,sim,não,não,sim,rohitdabra,https://n8n.io/workflows/9480
+17,4618,"Website Lead Capture with Apollo.io Enrichment, HubSpot Storage & Gmail Notifications",CAPT,não,5,webhook,hubspot,sim,sim,sim,n/a,não,não,não,infyom,https://n8n.io/workflows/4618
+18,13975,Reverse lookup emails with ScraperCity and sync contacts to HubSpot CRM,PROS,não,15,manualTrigger,hubspot,sim,sim,não,n/a,não,não,não,alexberman,https://n8n.io/workflows/13975
+19,4836,Automate HubSpot to Salesforce Lead Creation with Explorium AI Enrichment,ENRI,não,10,hubspotTrigger,hubspot; hubspotTrigger; salesforce,sim,sim,não,n/a,não,não,não,explorium,https://n8n.io/workflows/4836
+20,11598,"AI-Powered Lead Qualification with Zoho CRM, People Data Labs and Google Gemini",QUAL,sim,13,scheduleTrigger,zohoCrm,sim,sim,não,sim,não,não,não,weblineindia,https://n8n.io/workflows/11598
+21,14169,"Qualify and manage voice sales calls with Claude, GPT-4o, Gemini, and GoHighLevel",QUAL,sim,49,scheduleTrigger; webhook,highLevel,sim,sim,não,sim,não,não,não,smartflowautomate,https://n8n.io/workflows/14169

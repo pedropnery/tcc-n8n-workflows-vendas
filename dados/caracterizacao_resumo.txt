@@ -1,0 +1,12 @@
+Workflows caracterizados: 244
+Nós funcionais: mediana 12.0, média 14.2, mín 3, máx 53
+usa_ia: 122 (50%)
+agente_com_ferramenta_crm: 18 (7%)
+tem_supervisao_humana: 2 (1%)
+erro_silenciado: 33 (14%)
+Gatilhos: webhook 67, scheduleTrigger 56, manualTrigger 42, hubspotTrigger 19, formTrigger 15, cron 8, executeWorkflowTrigger 7, whatsAppTrigger 7
+I1_sem_tratamento_erro: sim 224 de 244 aplicáveis (92%)
+I2_sem_retentativa: sim 223 de 234 aplicáveis (95%); n/a 10
+I3_escrita_crm_sem_validacao: sim 48 de 186 aplicáveis (26%); n/a 58
+I4_ia_sem_supervisao: sim 95 de 95 aplicáveis (100%); n/a 149
+I5_segredo_embutido: sim 0 de 244 aplicáveis (0%)

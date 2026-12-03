@@ -1,0 +1,29 @@
+Candidatos (etapa 1): 331
+  −  34  EX1  Pago ou indisponível na biblioteca oficial  → restam 297
+  −   7  EX2  Não representa processo real (exemplo de 1–2 nós, servidor MCP genérico ou demonstração técnica)  → restam 290
+  −  11  EX3  Fora do domínio: suporte/chamados  → restam 279
+  −   4  EX4  Fora do domínio: RH/gestão de funcionários  → restam 275
+  −   5  EX5  Fora do domínio: operação de serviço (agendamento, execução de pedido)  → restam 270
+  −   8  EX6  Fora do domínio: financeiro/e-commerce sem registro da venda no CRM  → restam 262
+  −  11  EX7  Fora do domínio: marketing sem ação comercial no CRM (inclui influenciadores)  → restam 251
+  −   7  EX8  Fora do domínio: outro (jurídico, monitoramento, administração, produtividade)  → restam 244
+Corpus final: 244
+
+Propósito comercial (CI3) no corpus:
+   47  Qualificação e roteamento de leads
+   34  Enriquecimento/validação de dados de leads e empresas
+   31  Gestão do pipeline, negócios e propostas
+   28  Follow-up e nutrição de leads
+   24  Captura de leads para o CRM
+   15  Sincronização de dados comerciais do CRM
+   14  Chamadas e reuniões de vendas
+   14  Prospecção de novos leads/contas
+   13  Relacionamento pós-venda (onboarding, CSM, feedback, NPS, fidelização)
+    8  Relatórios comerciais
+    7  Retenção, renovação e upsell
+    7  Assistente de CRM em linguagem natural
+    1  Material de apoio à venda
+    1  Registro de interações comerciais no CRM
+
+Autores distintos no corpus: 113; top 3: [('itechnotion', 28), ('weblineindia', 25), ('rahul08', 16)] (= 28% do corpus)
+Casos de fronteira resolvidos por regra: 47 (20 incluídos)

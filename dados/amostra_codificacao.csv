@@ -1,0 +1,61 @@
+ID,Título,Propósito,I1_sem_tratamento_erro,I2_sem_retentativa,I3_escrita_crm_sem_validacao,I4_ia_sem_supervisao,I5_segredo_embutido,erro_silenciado,usa_ia,n_nos,Observação,Link
+11658,Auto-Generate Competitive Battle Cards from Websites with Zoho CRM and Gemini AI,APOI,sim,sim,não,sim,não,não,sim,14,,https://n8n.io/workflows/11658
+5131,Manage GoHighLevel CRM with Conversational AI Assistant and GPT-4o,ASSI,sim,n/a,n/a,sim,não,não,sim,18,,https://n8n.io/workflows/5131
+13218,Manage Streak CRM via WhatsApp using GPT‑4.1 and Gemini,ASSI,sim,não,n/a,sim,não,sim,sim,29,,https://n8n.io/workflows/13218
+6102,Salesforce Lead Capture with GPT-4 Personalized Email & SMS Follow-Up,CAPT,sim,sim,sim,n/a,não,não,sim,6,,https://n8n.io/workflows/6102
+12374,Capture website leads to HubSpot or Google Sheets with Slack follow-up,CAPT,sim,sim,não,n/a,não,sim,não,24,,https://n8n.io/workflows/12374
+1788,Add a new lead to Pipedrive once GitHub repo is forked,CAPT,sim,sim,não,n/a,não,não,não,8,,https://n8n.io/workflows/1788
+8701,"Personalized Lead Capture & Outreach with Albacross, Datagma, HubSpot & Gmail",CAPT,sim,sim,sim,n/a,não,não,não,7,,https://n8n.io/workflows/8701
+13343,"Enrich form leads with Lusha, waterfall enrichment, HubSpot, and Slack",CAPT,sim,sim,não,n/a,não,não,não,10,,https://n8n.io/workflows/13343
+14687,"Capture and enrich leads with GPT-4o, Postgres, Slack, Gmail and your CRM",CAPT,sim,sim,não,sim,não,não,sim,15,,https://n8n.io/workflows/14687
+8108,Quick HubSpot Contact Lookup in Slack for Sales & Support Teams,ENRI,sim,sim,n/a,n/a,não,não,não,10,,https://n8n.io/workflows/8108
+12188,"Automate company data enrichment with HubSpot, Sona & Google Sheets",ENRI,sim,sim,sim,n/a,não,sim,não,13,,https://n8n.io/workflows/12188
+15540,Enrich and deduplicate Slack-uploaded companies in HubSpot with Coresignal,ENRI,sim,sim,não,n/a,não,sim,não,27,,https://n8n.io/workflows/15540
+2171,Verify mailing address deliverability of new contacts in HighLevel Using Lob,ENRI,sim,sim,não,n/a,não,não,não,6,,https://n8n.io/workflows/2171
+12708,Sync and enrich HubSpot leads from Google Sheets and Telegram with Gemini and Lusha,ENRI,não,sim,não,sim,não,sim,sim,32,,https://n8n.io/workflows/12708
+8434,"Enrich HubSpot Contacts with LinkedIn Profiles using SerpAPI, Google Docs and AI",ENRI,sim,sim,sim,sim,não,não,sim,10,,https://n8n.io/workflows/8434
+7365,Generate Structured Company Descriptions with Bedrijfsdata Web RAG & OpenAI,ENRI,não,sim,não,sim,não,sim,sim,15,,https://n8n.io/workflows/7365
+2111,Enrich new Hubspot contacts with contact and company data from ExactBuyer,ENRI,não,sim,não,n/a,não,não,não,7,,https://n8n.io/workflows/2111
+8967,AI Email Reply with Full HubSpot Context + Slack Approval,FOLL,sim,sim,n/a,n/a,não,não,sim,13,,https://n8n.io/workflows/8967
+14803,"Send AI-personalized deal follow-ups from Zoho CRM via email, Slack and WhatsApp with Gemini",FOLL,sim,sim,não,sim,não,não,sim,15,,https://n8n.io/workflows/14803
+16004,"Send HubSpot deal follow-ups with Gmail, Slack, and Google Sheets",FOLL,sim,sim,não,n/a,não,não,não,18,,https://n8n.io/workflows/16004
+15598,"Trigger HVAC upsell campaigns from weather data and handle bookings with GoHighLevel, WhatsApp, WeatherAPI and Gemini",FOLL,sim,não,não,sim,não,sim,sim,36,,https://n8n.io/workflows/15598
+14984,"Automate social fan-out, marketplace outreach, and CRM alerts with Salesforce",FOLL,sim,sim,não,n/a,não,não,não,49,,https://n8n.io/workflows/14984
+15511,Turn webinar recordings into Salesforce follow-up emails with WayinVideo and GPT-4o-mini,FOLL,sim,sim,não,sim,não,não,sim,14,,https://n8n.io/workflows/15511
+1838,lemlist <> GPT-3: Supercharge your sales workflows,FOLL,sim,sim,não,sim,não,não,sim,12,,https://n8n.io/workflows/1838
+12328,Analyze lost HubSpot deals and generate revival strategies with OpenAI,PIPE,sim,sim,n/a,n/a,não,não,sim,16,,https://n8n.io/workflows/12328
+14271,Monitor deal risk from HubSpot and Gmail with GPT-4.1 mini and Slack alerts,PIPE,sim,sim,sim,sim,não,não,sim,12,,https://n8n.io/workflows/14271
+14312,"Create and send AI sales proposals using Gemini, Google Docs & Gmail",PIPE,sim,sim,sim,sim,não,não,sim,9,,https://n8n.io/workflows/14312
+15073,Predict deal close dates and update Salesforce with Groq and Google Sheets,PIPE,sim,sim,não,sim,não,não,sim,17,,https://n8n.io/workflows/15073
+16076,"Notify HubSpot deal stage changes with OpenAI, Slack and Gmail",PIPE,sim,sim,não,sim,não,não,sim,19,,https://n8n.io/workflows/16076
+12659,"Manage enterprise contract approvals and audit PDFs with HubSpot, Google Drive and Slack",PIPE,,,,,,,,,excluído do corpus na codificação manual (fluxo incompleto),https://n8n.io/workflows/12659
+6088,Automate Outbound Voice Calls from Go High Level Opportunities with Vapi,PIPE,sim,sim,n/a,n/a,não,não,não,5,,https://n8n.io/workflows/6088
+14993,Sync Salesforce leads and opportunities to PostgreSQL with backfill and incremental ETL,PIPE,sim,sim,n/a,n/a,não,não,não,17,,https://n8n.io/workflows/14993
+11628,"AI-Powered Customer Feedback Routing with Gmail, Slack, Pipedrive, Zendesk & Notion",POSV,sim,n/a,n/a,sim,não,sim,sim,18,,https://n8n.io/workflows/11628
+11489,AI-powered review sentiment analysis to Salesforce & Google Sheets with Decodo,POSV,sim,sim,não,sim,não,não,sim,12,,https://n8n.io/workflows/11489
+3706,"Analyze Client Transcripts & Route Feedback with GPT-4o Mini, HubSpot, and Gmail",POSV,sim,sim,sim,sim,não,não,sim,9,,https://n8n.io/workflows/3706
+14100,Monitor CRM hiring spikes and send Slack alerts with HubSpot and PredictLeads,PROS,sim,sim,não,n/a,não,não,não,13,,https://n8n.io/workflows/14100
+14032,Scrape Shopify store leads with ScraperCity and push verified contacts to HubSpot CRM,PROS,sim,sim,não,n/a,não,não,não,25,,https://n8n.io/workflows/14032
+16794,"Generate Google Maps leads with Apify, Hunter, and HubSpot CRM",PROS,sim,sim,não,n/a,não,sim,não,19,,https://n8n.io/workflows/16794
+11258,"Enrich & Qualify Leads with Azure OpenAI, Bright Data MCP & HubSpot CRM",QUAL,sim,sim,não,sim,não,não,sim,16,,https://n8n.io/workflows/11258
+8240,"Qualify High-Budget Leads: Typeform to HubSpot, Google Sheets & Slack Alerts",QUAL,sim,sim,não,n/a,não,não,não,7,,https://n8n.io/workflows/8240
+12601,Vet new Shopify leads with ZeroBounce and sync qualified contacts to HubSpot,QUAL,não,sim,não,n/a,não,não,não,20,,https://n8n.io/workflows/12601
+9433,"Enrich and Score Leads Automatically with Claude AI, PDL and Perplexity",QUAL,sim,sim,não,sim,não,sim,sim,23,,https://n8n.io/workflows/9433
+16173,"Score leads and send WhatsApp proposals with Gemini, HighLevel and Apify",QUAL,sim,não,não,sim,não,não,sim,28,,https://n8n.io/workflows/16173
+9739,"Qualify & Route Leads Across Channels with GPT-4o, Slack & CRM Integration",QUAL,sim,sim,não,sim,não,não,sim,16,,https://n8n.io/workflows/9739
+10150,AI-Driven Lead Classification & Routing with HighLevel and Azure GPT-4o-mini,QUAL,sim,sim,n/a,n/a,não,não,sim,12,,https://n8n.io/workflows/10150
+7567,Typeform to HubSpot: AI-Enriched & Scored Leads with GPT-4o-mini,QUAL,sim,sim,não,sim,não,não,sim,12,,https://n8n.io/workflows/7567
+16782,"Qualify and route free signups with Twain, Claude, Slack, HubSpot and Gmail",QUAL,não,sim,não,sim,não,sim,sim,23,,https://n8n.io/workflows/16782
+16007,"Qualify WhatsApp insurance leads with OpenAI, HubSpot, and Slack",QUAL,sim,sim,não,sim,não,não,sim,12,,https://n8n.io/workflows/16007
+6595,WhatsApp Message Auto-Logger for Vtiger CRM with Lead Relation,REGI,sim,sim,não,n/a,não,não,não,9,,https://n8n.io/workflows/6595
+10148,"Automated Sales Leaderboard with HighLevel CRM, GPT-4o, Notion & Slack",RELA,sim,sim,n/a,n/a,não,não,sim,11,,https://n8n.io/workflows/10148
+16869,Send weekly Salesforce sales behavior coaching reports with Groq and Gmail,RELA,sim,sim,n/a,n/a,não,não,sim,19,,https://n8n.io/workflows/16869
+7344,"Predict Customer Churn Risk & Create Interventions with GPT-4, Zendesk & HubSpot",RETE,sim,sim,não,n/a,não,não,não,14,,https://n8n.io/workflows/7344
+10147,"Automate Client Renewal Alerts from GoHighLevel to Gmail, Slack & Google Sheets",RETE,sim,sim,n/a,n/a,não,não,não,10,,https://n8n.io/workflows/10147
+11600,"Automate Lead Meeting Scheduling with Zoho CRM, Google Calendar & Gemini AI",REUN,sim,sim,não,sim,não,sim,sim,16,,https://n8n.io/workflows/11600
+12970,"Schedule and confirm revenue ops meetings with Pipedrive, Google Calendar and Slack",REUN,sim,sim,n/a,n/a,não,não,não,8,,https://n8n.io/workflows/12970
+16195,"Send Calendly sales prep briefs with HubSpot, Clearbit, OpenAI, Slack and Gmail",REUN,sim,sim,n/a,n/a,não,não,sim,16,,https://n8n.io/workflows/16195
+13225,Sync CRM contacts with Mailchimp and Pipedrive,SYNC,sim,sim,não,n/a,não,não,não,15,,https://n8n.io/workflows/13225
+13233,"Sync contacts, consent, and segments between KlickTipp and Pipedrive",SYNC,sim,sim,não,n/a,não,sim,não,26,,https://n8n.io/workflows/13233
+16832,Sync Salesforce MQL lead journey timelines with Factors.ai,SYNC,sim,sim,não,n/a,não,sim,não,16,,https://n8n.io/workflows/16832
+1792,Create Salesforce accounts based on Google Sheets data,SYNC,sim,sim,não,n/a,não,não,não,12,,https://n8n.io/workflows/1792
